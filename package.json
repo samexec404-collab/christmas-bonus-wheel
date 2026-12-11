@@ -1,0 +1,8 @@
+{
+  "name": "christmas-bonus-wheel-netlify",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": { "build": "echo 'Static site and Netlify Functions ready' " },
+  "dependencies": {}
+}
